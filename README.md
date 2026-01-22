@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Status](https://img.shields.io/badge/STATUS-Active-brightgreen?style=for-the-badge)]() [![arXiv](https://img.shields.io/badge/arXiv-2601.14004v1-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2601.14004)
+[![Status](https://img.shields.io/badge/STATUS-Active-brightgreen?style=for-the-badge)]()
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
